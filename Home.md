@@ -10,3 +10,6 @@ Winery management system is an information system that will allow a person to ma
 
 ## Use case diagram
 ![](https://user-images.githubusercontent.com/80093856/113921067-d9a97b00-97e5-11eb-94a3-8998e4a6b6a1.png)
+
+## Class diagram
+![](https://user-images.githubusercontent.com/80093856/113921088-df06c580-97e5-11eb-8a3c-ae1ba20301d3.png)
